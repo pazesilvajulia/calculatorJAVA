@@ -14,7 +14,7 @@ public class Main {
 
     public void criarGUI() { //metodo responsavel por criar a interface
         // Janela principal
-        JFrame frame = new JFrame("Calculadora"); //cria a janela e seu titulo
+        JFrame frame = new JFrame("My own Java Calculator :)"); //cria a janela e seu titulo
         frame.setSize(300, 400); // define tamanho
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //encerra o programa quando a janela for fechada
         frame.setLayout(new BorderLayout());//define organizacao dos componentes
@@ -23,7 +23,7 @@ public class Main {
         display = new JTextField();
         display.setEditable(false); //usuario nao digita no teclado, só botoes
         display.setHorizontalAlignment(JTextField.RIGHT); //numeros alinhados a direita
-        display.setFont(new Font("Arial", Font.PLAIN, 24)); //seta a fonte e tamanho
+        display.setFont(new Font("Arial", Font.PLAIN, 30)); //seta a fonte e tamanho
         frame.add(display, BorderLayout.NORTH); //adiciona o display na parte north da janela
 
         // Painel de botões
@@ -33,15 +33,15 @@ public class Main {
 
         // Botões
         String[] botoes = {
-                "7","8","9","/",
+                "1","2","3","/",
                 "4","5","6","*",
-                "1","2","3","-",
+                "7","8","9","-",
                 "0","C","=","+"
         };
 
         for (String texto : botoes) { //faz isso pra cada um da matriz
             JButton botao = new JButton(texto); // cria botao com o texto
-            botao.setFont(new Font("Arial", Font.PLAIN, 20));
+            botao.setFont(new Font("Arial", Font.PLAIN, 25));
             botao.addActionListener(new ActionListener() { //define o que acontece quando clica no botao
                 public void actionPerformed(ActionEvent e) {
                     botaoClicado(texto); // chama esse aqui
