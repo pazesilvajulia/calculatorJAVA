@@ -1,6 +1,6 @@
 import javax.swing.*; //jframe, jbutton, etc.
 import java.awt.*; // layouts cores e fontes
-import java.awt.event.*; //ouvir eventos
+import java.awt.event.*; //ouvir eventoos
 
 public class Main {
 
